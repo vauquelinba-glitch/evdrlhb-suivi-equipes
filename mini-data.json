@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-08",
   "coverageEnd": "2026-12-12",
   "resultPolicy": "per_team",
   "teams": [
@@ -189,7 +189,8 @@
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/rencontre-2737642/"
             }
           ],
-          "resultPolicy": "ffhandball"
+          "resultPolicy": "ffhandball",
+          "verifiedAt": "2026-12-08"
         },
         {
           "id": "u11league-j2",
@@ -229,7 +230,8 @@
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/rencontre-2737645/"
             }
           ],
-          "resultPolicy": "ffhandball"
+          "resultPolicy": "ffhandball",
+          "verifiedAt": "2026-12-08"
         },
         {
           "id": "u11league-j3",
@@ -269,7 +271,8 @@
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/rencontre-2737648/"
             }
           ],
-          "resultPolicy": "ffhandball"
+          "resultPolicy": "ffhandball",
+          "verifiedAt": "2026-12-08"
         },
         {
           "id": "u11cup-199851",
@@ -326,7 +329,8 @@
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199851/rencontre-2766280/"
             }
           ],
-          "resultPolicy": "ffhandball"
+          "resultPolicy": "ffhandball",
+          "verifiedAt": "2026-12-08"
         },
         {
           "id": "u11cup-200846",
@@ -401,7 +405,8 @@
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-200846/rencontre-2784621/"
             }
           ],
-          "resultPolicy": "ffhandball"
+          "resultPolicy": "ffhandball",
+          "verifiedAt": "2026-12-08"
         },
         {
           "id": "u11league-j4",
@@ -441,7 +446,8 @@
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/rencontre-2737652/"
             }
           ],
-          "resultPolicy": "ffhandball"
+          "resultPolicy": "ffhandball",
+          "verifiedAt": "2026-12-08"
         },
         {
           "id": "u11cup-199858",
@@ -458,7 +464,24 @@
             "E VAL DE REUIL LOUVIERS HB 2",
             "EZY SUR EURE"
           ],
-          "results": [],
+          "results": [
+            {
+              "team": "E VAL DE REUIL LOUVIERS HB 2",
+              "opponent": "FJEP FLEURY / ANDELLE",
+              "for": "15",
+              "against": "17",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199858/rencontre-2766299/",
+              "id": "2766299"
+            },
+            {
+              "team": "E VAL DE REUIL LOUVIERS HB 2",
+              "opponent": "EZY SUR EURE",
+              "for": "10",
+              "against": "FO",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199858/rencontre-2766301/",
+              "id": "2766301"
+            }
+          ],
           "note": "Lieu du tournoi vérifié sur la fiche FFHB ; l’ordre domicile/extérieur des rencontres ne désigne pas le club organisateur.",
           "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199858/",
           "fixtures": [
@@ -467,8 +490,8 @@
               "date": "2026-12-06T14:00:00+01:00",
               "equipe1Libelle": "FJEP FLEURY / ANDELLE",
               "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
-              "equipe1Score": null,
-              "equipe2Score": null,
+              "equipe1Score": "17",
+              "equipe2Score": "15",
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199858/rencontre-2766299/"
             },
             {
@@ -476,12 +499,13 @@
               "date": "2026-12-06T14:00:00+01:00",
               "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 2",
               "equipe2Libelle": "EZY SUR EURE",
-              "equipe1Score": null,
-              "equipe2Score": null,
+              "equipe1Score": "10",
+              "equipe2Score": "FO",
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199858/rencontre-2766301/"
             }
           ],
-          "resultPolicy": "ffhandball"
+          "resultPolicy": "ffhandball",
+          "verifiedAt": "2026-12-08"
         },
         {
           "id": "u11cup-199861",
@@ -498,7 +522,24 @@
             "E VAL DE REUIL LOUVIERS HB 1",
             "C.S. ANDELYS"
           ],
-          "results": [],
+          "results": [
+            {
+              "team": "E VAL DE REUIL LOUVIERS HB 1",
+              "opponent": "HBC LE NEUBOURG",
+              "for": "10",
+              "against": "FO",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199861/rencontre-2766308/",
+              "id": "2766308"
+            },
+            {
+              "team": "E VAL DE REUIL LOUVIERS HB 1",
+              "opponent": "C.S. ANDELYS",
+              "for": "33",
+              "against": "7",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199861/rencontre-2766310/",
+              "id": "2766310"
+            }
+          ],
           "note": "Lieu du tournoi vérifié sur la fiche FFHB ; l’ordre domicile/extérieur des rencontres ne désigne pas le club organisateur.",
           "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199861/",
           "fixtures": [
@@ -507,8 +548,8 @@
               "date": "2026-12-06T14:00:00+01:00",
               "equipe1Libelle": "HBC LE NEUBOURG",
               "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 1",
-              "equipe1Score": null,
-              "equipe2Score": null,
+              "equipe1Score": "FO",
+              "equipe2Score": "10",
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199861/rencontre-2766308/"
             },
             {
@@ -516,12 +557,13 @@
               "date": "2026-12-06T14:00:00+01:00",
               "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 1",
               "equipe2Libelle": "C.S. ANDELYS",
-              "equipe1Score": null,
-              "equipe2Score": null,
+              "equipe1Score": "33",
+              "equipe2Score": "7",
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199861/rencontre-2766310/"
             }
           ],
-          "resultPolicy": "ffhandball"
+          "resultPolicy": "ffhandball",
+          "verifiedAt": "2026-12-08"
         },
         {
           "id": "u11league-j5",
@@ -552,7 +594,8 @@
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/rencontre-2737654/"
             }
           ],
-          "resultPolicy": "ffhandball"
+          "resultPolicy": "ffhandball",
+          "verifiedAt": "2026-12-08"
         }
       ],
       "resultPolicy": "ffhandball",
@@ -560,7 +603,7 @@
         {
           "label": "Championnat · Phase 1 · Poule B",
           "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/",
-          "standings": null
+          "standings": []
         },
         {
           "label": "Challenge de l’Eure · U11 ANS M CH1 T5",
@@ -664,36 +707,36 @@
           "standings": [
             {
               "place": "1",
-              "equipe_libelle": "E VAL DE REUIL LOUVIERS HB 2",
-              "point": "0",
-              "joue": "0",
-              "gagne": "0",
+              "equipe_libelle": "FJEP FLEURY / ANDELLE",
+              "point": "6",
+              "joue": "2",
+              "gagne": "1",
               "nul": "0",
               "perdu": "0",
-              "butPlus": "0",
-              "butMoins": "0",
-              "diff": "0"
+              "butPlus": "17",
+              "butMoins": "15",
+              "diff": "2"
             },
             {
               "place": "2",
-              "equipe_libelle": "FJEP FLEURY / ANDELLE",
-              "point": "0",
-              "joue": "0",
+              "equipe_libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "point": "4",
+              "joue": "2",
               "gagne": "0",
               "nul": "0",
-              "perdu": "0",
-              "butPlus": "0",
-              "butMoins": "0",
-              "diff": "0"
+              "perdu": "1",
+              "butPlus": "15",
+              "butMoins": "17",
+              "diff": "-2"
             },
             {
               "place": "3",
               "equipe_libelle": "EZY SUR EURE",
               "point": "0",
-              "joue": "0",
+              "joue": "2",
               "gagne": "0",
               "nul": "0",
-              "perdu": "0",
+              "perdu": "2",
               "butPlus": "0",
               "butMoins": "0",
               "diff": "0"
@@ -707,35 +750,35 @@
             {
               "place": "1",
               "equipe_libelle": "E VAL DE REUIL LOUVIERS HB 1",
-              "point": "0",
-              "joue": "0",
-              "gagne": "0",
+              "point": "6",
+              "joue": "2",
+              "gagne": "1",
               "nul": "0",
               "perdu": "0",
-              "butPlus": "0",
-              "butMoins": "0",
-              "diff": "0"
+              "butPlus": "33",
+              "butMoins": "7",
+              "diff": "26"
             },
             {
               "place": "2",
               "equipe_libelle": "C.S. ANDELYS",
-              "point": "0",
-              "joue": "0",
+              "point": "4",
+              "joue": "2",
               "gagne": "0",
               "nul": "0",
-              "perdu": "0",
-              "butPlus": "0",
-              "butMoins": "0",
-              "diff": "0"
+              "perdu": "1",
+              "butPlus": "7",
+              "butMoins": "33",
+              "diff": "-26"
             },
             {
               "place": "3",
               "equipe_libelle": "HBC LE NEUBOURG",
               "point": "0",
-              "joue": "0",
+              "joue": "2",
               "gagne": "0",
               "nul": "0",
-              "perdu": "0",
+              "perdu": "2",
               "butPlus": "0",
               "butMoins": "0",
               "diff": "0"
@@ -747,8 +790,8 @@
         "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/",
         "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199861/"
       ],
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-08"
     }
   ],
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-08"
 }
