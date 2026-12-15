@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-15",
   "coverageEnd": "2026-12-12",
   "resultPolicy": "per_team",
   "teams": [
@@ -129,14 +129,28 @@
           "time": "14:00",
           "venue": "Gymnase Jeannie Longo, 2 rue Eugène Lavoisier, Étrépagny",
           "participants": [
-            "EVDRLHB 1",
-            "EVDRLHB 2",
+            "EVDRLHB U9",
             "Gravigny Miserey 1 & 2",
             "US Étrépagny",
             "Vexin-sur-Epte"
           ],
-          "results": [],
-          "note": ""
+          "results": [
+            {
+              "team": "EVDRLHB U9",
+              "opponent": "US Étrépagny 1",
+              "for": 19,
+              "against": 1,
+              "home": false
+            },
+            {
+              "team": "EVDRLHB U9",
+              "opponent": "US Étrépagny 2",
+              "for": 20,
+              "against": 0,
+              "home": false
+            }
+          ],
+          "note": "Une seule équipe EVDRLHB U9 engagée. Résultats communiqués par le club."
         }
       ],
       "resultPolicy": "user_only"
@@ -580,8 +594,18 @@
             "EVDRLHB 2",
             "HBC ROUMOIS 1ET2"
           ],
-          "results": [],
-          "note": "Scores FFHB sous le libellé EVDRLHB 2 ; ils ne sont pas attribués à l’équipe 1. Le planning PDF mentionne les équipes 1 et 2.",
+          "results": [
+            {
+              "team": "E VAL DE REUIL LOUVIERS HB 2",
+              "opponent": "HBC ROUMOIS 1ET2",
+              "for": 32,
+              "against": 26,
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/rencontre-2737654/",
+              "id": "2737654",
+              "home": false
+            }
+          ],
+          "note": "Score global publié sous EVDRLHB 2. U11 1 • Résultat en attente sur FFHandball.",
           "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/",
           "fixtures": [
             {
@@ -589,13 +613,13 @@
               "date": "2026-12-12T14:00:00+01:00",
               "equipe1Libelle": "HBC ROUMOIS 1ET2",
               "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
-              "equipe1Score": null,
-              "equipe2Score": null,
+              "equipe1Score": 26,
+              "equipe2Score": 32,
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/rencontre-2737654/"
             }
           ],
           "resultPolicy": "ffhandball",
-          "verifiedAt": "2026-12-08"
+          "verifiedAt": "2026-12-15"
         }
       ],
       "resultPolicy": "ffhandball",
@@ -710,24 +734,24 @@
               "equipe_libelle": "FJEP FLEURY / ANDELLE",
               "point": "6",
               "joue": "2",
-              "gagne": "1",
+              "gagne": "2",
               "nul": "0",
               "perdu": "0",
-              "butPlus": "17",
+              "butPlus": "27",
               "butMoins": "15",
-              "diff": "2"
+              "diff": "12"
             },
             {
               "place": "2",
               "equipe_libelle": "E VAL DE REUIL LOUVIERS HB 2",
               "point": "4",
               "joue": "2",
-              "gagne": "0",
+              "gagne": "1",
               "nul": "0",
               "perdu": "1",
-              "butPlus": "15",
+              "butPlus": "25",
               "butMoins": "17",
-              "diff": "-2"
+              "diff": "8"
             },
             {
               "place": "3",
@@ -738,8 +762,8 @@
               "nul": "0",
               "perdu": "2",
               "butPlus": "0",
-              "butMoins": "0",
-              "diff": "0"
+              "butMoins": "20",
+              "diff": "-20"
             }
           ]
         },
@@ -790,8 +814,8 @@
         "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/",
         "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199861/"
       ],
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-15"
     }
   ],
-  "checkedAt": "2026-12-08"
+  "checkedAt": "2026-12-15"
 }
