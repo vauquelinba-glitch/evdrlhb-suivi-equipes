@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-22",
   "coverageEnd": "2026-12-12",
   "resultPolicy": "per_team",
   "teams": [
@@ -808,14 +808,194 @@
               "diff": "0"
             }
           ]
+        },
+        {
+          "label": "U11 1 · Phase 2 · Excellence départementale",
+          "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/",
+          "standings": [
+            {
+              "place": "1",
+              "equipe_libelle": "SMV VERNON - SAINT MARCEL  1",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "2",
+              "equipe_libelle": "SMV VERNON - SAINT MARCEL  2",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "3",
+              "equipe_libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "4",
+              "equipe_libelle": "ST SEBASTIEN HB",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "5",
+              "equipe_libelle": "AS CARSIX",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "6",
+              "equipe_libelle": "MESNILS SUR ITON HB",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            }
+          ],
+          "fixtures": [
+            {
+              "ext_rencontreId": "2812789",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "equipe2Libelle": "SMV VERNON - SAINT MARCEL  1",
+              "equipe1Id": "2018391",
+              "equipe2Id": "2018389",
+              "date": null,
+              "journeeNumero": "1",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812789/"
+            },
+            {
+              "ext_rencontreId": "2812792",
+              "equipe1Libelle": "ST SEBASTIEN HB",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "equipe1Id": "2018387",
+              "equipe2Id": "2018391",
+              "date": null,
+              "journeeNumero": "2",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812792/"
+            },
+            {
+              "ext_rencontreId": "2812793",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "equipe2Libelle": "MESNILS SUR ITON HB",
+              "equipe1Id": "2018391",
+              "equipe2Id": "2018390",
+              "date": null,
+              "journeeNumero": "3",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812793/"
+            },
+            {
+              "ext_rencontreId": "2812797",
+              "equipe1Libelle": "AS CARSIX",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "equipe1Id": "2018388",
+              "equipe2Id": "2018391",
+              "date": null,
+              "journeeNumero": "4",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812797/"
+            },
+            {
+              "ext_rencontreId": "2812801",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "equipe2Libelle": "SMV VERNON - SAINT MARCEL  2",
+              "equipe1Id": "2018391",
+              "equipe2Id": "2018392",
+              "date": null,
+              "journeeNumero": "5",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812801/"
+            },
+            {
+              "ext_rencontreId": "2812804",
+              "equipe1Libelle": "SMV VERNON - SAINT MARCEL  1",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "equipe1Id": "2018389",
+              "equipe2Id": "2018391",
+              "date": null,
+              "journeeNumero": "6",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812804/"
+            },
+            {
+              "ext_rencontreId": "2812807",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "equipe2Libelle": "ST SEBASTIEN HB",
+              "equipe1Id": "2018391",
+              "equipe2Id": "2018387",
+              "date": null,
+              "journeeNumero": "7",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812807/"
+            },
+            {
+              "ext_rencontreId": "2812808",
+              "equipe1Libelle": "MESNILS SUR ITON HB",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "equipe1Id": "2018390",
+              "equipe2Id": "2018391",
+              "date": null,
+              "journeeNumero": "8",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812808/"
+            },
+            {
+              "ext_rencontreId": "2812812",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "equipe2Libelle": "AS CARSIX",
+              "equipe1Id": "2018391",
+              "equipe2Id": "2018388",
+              "date": null,
+              "journeeNumero": "9",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812812/"
+            },
+            {
+              "ext_rencontreId": "2812816",
+              "equipe1Libelle": "SMV VERNON - SAINT MARCEL  2",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 1",
+              "equipe1Id": "2018392",
+              "equipe2Id": "2018391",
+              "date": null,
+              "journeeNumero": "10",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812816/"
+            }
+          ]
         }
       ],
       "sources": [
         "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/",
         "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199861/"
       ],
-      "verifiedAt": "2026-12-15"
+      "verifiedAt": "2026-12-22"
     }
   ],
-  "checkedAt": "2026-12-15"
+  "checkedAt": "2026-12-22"
 }
