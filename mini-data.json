@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-29",
   "coverageEnd": "2026-12-12",
   "resultPolicy": "per_team",
   "teams": [
@@ -620,6 +620,92 @@
           ],
           "resultPolicy": "ffhandball",
           "verifiedAt": "2026-12-15"
+        },
+        {
+          "id": "u11-204328-j1",
+          "date": "2027-01-09",
+          "endDate": "2027-01-09",
+          "time": "15:00",
+          "venue": "Gymnase Bernard-Chandelier, Aubevoye",
+          "host": null,
+          "home": false,
+          "round": "J1",
+          "competition": "U11 2 · Honneur Est",
+          "participants": [
+            "HBC GAILLON AUBEVOYE",
+            "E VAL DE REUIL LOUVIERS HB 2",
+            "PT DE L'ARCHE ROMILLY/ANDELLE ALIZAY HB"
+          ],
+          "note": "Deux confrontations dans la même salle. Organisateur à confirmer.",
+          "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/journee-1/",
+          "verifiedAt": "2026-12-29",
+          "fixtures": [
+            {
+              "ext_rencontreId": "2826455",
+              "equipe1Libelle": "HBC GAILLON AUBEVOYE",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023098",
+              "equipe2Id": "2023099",
+              "date": "2027-01-09T15:00:00+01:00",
+              "journeeNumero": "1",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826455/"
+            },
+            {
+              "ext_rencontreId": "2826457",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe2Libelle": "PT  DE L'ARCHE ROMILLY/ANDELLE ALIZAY HB",
+              "equipe1Id": "2023099",
+              "equipe2Id": "2023100",
+              "date": "2027-01-09T15:00:00+01:00",
+              "journeeNumero": "1",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826457/"
+            }
+          ],
+          "results": [],
+          "resultPolicy": "ffhandball"
+        },
+        {
+          "id": "u11-204328-j2",
+          "date": "2027-01-16",
+          "endDate": "2027-01-16",
+          "time": "14:00",
+          "venue": "Lieu à confirmer",
+          "host": null,
+          "home": false,
+          "round": "J2",
+          "competition": "U11 2 · Honneur Est",
+          "participants": [
+            "FJEP FLEURY / ANDELLE",
+            "E VAL DE REUIL LOUVIERS HB 2",
+            "US ETREPAGNY"
+          ],
+          "note": "Les fiches indiquent deux salles différentes à la même heure, à Fleury-sur-Andelle et à Étrépagny. À vérifier avant déplacement.",
+          "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/journee-2/",
+          "verifiedAt": "2026-12-29",
+          "fixtures": [
+            {
+              "ext_rencontreId": "2826462",
+              "equipe1Libelle": "FJEP FLEURY / ANDELLE",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023094",
+              "equipe2Id": "2023099",
+              "date": "2027-01-16T14:00:00+01:00",
+              "journeeNumero": "2",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826462/"
+            },
+            {
+              "ext_rencontreId": "2826463",
+              "equipe1Libelle": "US ETREPAGNY",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023095",
+              "equipe2Id": "2023099",
+              "date": "2027-01-16T14:00:00+01:00",
+              "journeeNumero": "2",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826463/"
+            }
+          ],
+          "results": [],
+          "resultPolicy": "ffhandball"
         }
       ],
       "resultPolicy": "ffhandball",
@@ -988,14 +1074,290 @@
               "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-203701/rencontre-2812816/"
             }
           ]
+        },
+        {
+          "label": "U11 2 · Phase 2 · Honneur Est",
+          "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/",
+          "standings": [
+            {
+              "place": "1",
+              "equipe_libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "2",
+              "equipe_libelle": "PT  DE L'ARCHE ROMILLY/ANDELLE ALIZAY HB",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "3",
+              "equipe_libelle": "HBC GAILLON AUBEVOYE",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "4",
+              "equipe_libelle": "C.S. ANDELYS",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "5",
+              "equipe_libelle": "FJEP FLEURY / ANDELLE",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "6",
+              "equipe_libelle": "GISORS HB",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "7",
+              "equipe_libelle": "US ETREPAGNY",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "8",
+              "equipe_libelle": "VEXIN SUR EPTE HB",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            },
+            {
+              "place": "9",
+              "equipe_libelle": "HBC GASNY",
+              "point": "0",
+              "joue": "0",
+              "gagne": "0",
+              "nul": "0",
+              "perdu": "0",
+              "butPlus": "0",
+              "butMoins": "0",
+              "diff": "0"
+            }
+          ],
+          "fixtures": [
+            {
+              "ext_rencontreId": "2826455",
+              "equipe1Libelle": "HBC GAILLON AUBEVOYE",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023098",
+              "equipe2Id": "2023099",
+              "date": "2027-01-09T15:00:00+01:00",
+              "journeeNumero": "1",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826455/"
+            },
+            {
+              "ext_rencontreId": "2826457",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe2Libelle": "PT  DE L'ARCHE ROMILLY/ANDELLE ALIZAY HB",
+              "equipe1Id": "2023099",
+              "equipe2Id": "2023100",
+              "date": "2027-01-09T15:00:00+01:00",
+              "journeeNumero": "1",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826457/"
+            },
+            {
+              "ext_rencontreId": "2826462",
+              "equipe1Libelle": "FJEP FLEURY / ANDELLE",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023094",
+              "equipe2Id": "2023099",
+              "date": "2027-01-16T14:00:00+01:00",
+              "journeeNumero": "2",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826462/"
+            },
+            {
+              "ext_rencontreId": "2826463",
+              "equipe1Libelle": "US ETREPAGNY",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023095",
+              "equipe2Id": "2023099",
+              "date": "2027-01-16T14:00:00+01:00",
+              "journeeNumero": "2",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826463/"
+            },
+            {
+              "ext_rencontreId": "2826467",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe2Libelle": "GISORS HB",
+              "equipe1Id": "2023099",
+              "equipe2Id": "2023096",
+              "date": null,
+              "journeeNumero": "3",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826467/"
+            },
+            {
+              "ext_rencontreId": "2826468",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe2Libelle": "HBC GAILLON AUBEVOYE",
+              "equipe1Id": "2023099",
+              "equipe2Id": "2023098",
+              "date": null,
+              "journeeNumero": "3",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826468/"
+            },
+            {
+              "ext_rencontreId": "2826480",
+              "equipe1Libelle": "GISORS HB",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023096",
+              "equipe2Id": "2023099",
+              "date": null,
+              "journeeNumero": "4",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826480/"
+            },
+            {
+              "ext_rencontreId": "2826481",
+              "equipe1Libelle": "HBC GASNY",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023093",
+              "equipe2Id": "2023099",
+              "date": null,
+              "journeeNumero": "4",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826481/"
+            },
+            {
+              "ext_rencontreId": "2826488",
+              "equipe1Libelle": "C.S. ANDELYS",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023092",
+              "equipe2Id": "2023099",
+              "date": null,
+              "journeeNumero": "5",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826488/"
+            },
+            {
+              "ext_rencontreId": "2826490",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe2Libelle": "FJEP FLEURY / ANDELLE",
+              "equipe1Id": "2023099",
+              "equipe2Id": "2023094",
+              "date": null,
+              "journeeNumero": "5",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826490/"
+            },
+            {
+              "ext_rencontreId": "2826494",
+              "equipe1Libelle": "VEXIN SUR EPTE HB",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023097",
+              "equipe2Id": "2023099",
+              "date": null,
+              "journeeNumero": "6",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826494/"
+            },
+            {
+              "ext_rencontreId": "2826496",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe2Libelle": "PT  DE L'ARCHE ROMILLY/ANDELLE ALIZAY HB",
+              "equipe1Id": "2023099",
+              "equipe2Id": "2023100",
+              "date": null,
+              "journeeNumero": "6",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826496/"
+            },
+            {
+              "ext_rencontreId": "2826509",
+              "equipe1Libelle": "C.S. ANDELYS",
+              "equipe2Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe1Id": "2023092",
+              "equipe2Id": "2023099",
+              "date": null,
+              "journeeNumero": "7",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826509/"
+            },
+            {
+              "ext_rencontreId": "2826511",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe2Libelle": "PT  DE L'ARCHE ROMILLY/ANDELLE ALIZAY HB",
+              "equipe1Id": "2023099",
+              "equipe2Id": "2023100",
+              "date": null,
+              "journeeNumero": "7",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826511/"
+            },
+            {
+              "ext_rencontreId": "2826512",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe2Libelle": "VEXIN SUR EPTE HB",
+              "equipe1Id": "2023099",
+              "equipe2Id": "2023097",
+              "date": null,
+              "journeeNumero": "8",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826512/"
+            },
+            {
+              "ext_rencontreId": "2826513",
+              "equipe1Libelle": "E VAL DE REUIL LOUVIERS HB 2",
+              "equipe2Libelle": "FJEP FLEURY / ANDELLE",
+              "equipe1Id": "2023099",
+              "equipe2Id": "2023094",
+              "date": null,
+              "journeeNumero": "8",
+              "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculin-33439/poule-204328/rencontre-2826513/"
+            }
+          ]
         }
       ],
       "sources": [
         "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/11-masculine-33439/poule-197703/",
         "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u-11-ans-masculin-challenge-de-l-eure-33672/poule-199861/"
       ],
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-29"
     }
   ],
-  "checkedAt": "2026-12-22"
+  "checkedAt": "2026-12-29"
 }
